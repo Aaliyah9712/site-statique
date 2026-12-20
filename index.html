@@ -1,14 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WAC: Ex_01</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Découvrez les formations Klivio en développement personnel, progressez à votre rythme et partagez votre expertise.">
+  <meta name="theme-color" content="#152137">
+  <title>Klivio — Les meilleures formations pour progresser</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Bienvenue sur ma page</h1>
-  <p>Ceci est ma première page HTML.</p>
-  <img src="https://picsum.photos/300/200" alt="Photographie aléatoire de paysage">
-  <a href="https://www.example.com" target="_blank" rel="noopener noreferrer">Mon lien d'exemple</a>
+<header class="topbar">
+  <a class="brand" href="#accueil" aria-label="Klivio — accueil">
+  <img src="assets/logo.png" alt="Klivio">
+</a>
+  <nav class="navigation" aria-label="Navigation principale"><a href="#formations">Les formations</a><div class="header-search" role="search" aria-label="Rechercher les formations"><label class="visually-hidden" for="header-course-search-input">Rechercher une formation</label><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i><input id="header-course-search-input" type="search" autocomplete="off" spellcheck="false" placeholder="Rechercher…" aria-controls="course-results" aria-describedby="course-search-status"><button class="header-search-reset" type="button" aria-label="Effacer la recherche" hidden>×</button></div></nav>
+  <div class="account"><a href="#connexion">Connexion</a><a class="account-cta" href="#inscription">Inscription</a></div>
+  
+</header>
+<main id="accueil">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-overlay"></div>
+    <div class="hero-inner"><h1 id="hero-title">Klivio, l’allié de votre progression</h1><p>Les meilleures formations sur le développement personnel</p><a class="hero-cta" href="#formations">En savoir plus <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a></div>
+  </section>
+  <section class="courses wrap" id="formations" aria-label="Nos formations">
+    <div class="course-search" role="search" aria-label="Rechercher dans les formations">
+      <label for="course-search-input">Rechercher une formation</label>
+      <div class="course-search-controls">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="course-search-input" type="search" autocomplete="off" spellcheck="false" placeholder="Ex. gestion du stress" aria-controls="course-results" aria-describedby="course-search-status">
+        <button class="search-reset" type="button" hidden>Effacer</button>
+      </div>
+      <p class="search-status" id="course-search-status" role="status" aria-live="polite" hidden></p>
+    </div>
+    <div id="course-results">
+
+    <div class="course-section"><h2>Les formations populaires</h2><div class="course-grid">
+      <article class="course-card"><div class="course-image tone-1" role="img" aria-label="Visuel de formation — prise de parole"><span class="price"><strong>15,99 €</strong><del>60 €</del></span><i class="fa-solid fa-microphone-lines" aria-hidden="true"></i></div><div class="course-details"><h3>Parler en public</h3><p class="teacher">Sonia Lefèvre <span>|</span> Coach prise de parole</p><div class="course-rating" role="img" aria-label="Note : 5 étoiles sur 5"><span aria-hidden="true">★★★★★</span></div><p>Gagnez en aisance et captez votre auditoire</p></div></article>
+      <article class="course-card"><div class="course-image tone-2" role="img" aria-label="Visuel de formation — gestion du stress"><span class="price"><strong>15,99 €</strong><del>60 €</del></span><i class="fa-solid fa-spa" aria-hidden="true"></i></div><div class="course-details"><h3>Gérer le stress</h3><p class="teacher">Lucie Garnier <span>|</span> Formatrice</p><div class="course-rating" role="img" aria-label="Note : 5 étoiles sur 5"><span aria-hidden="true">★★★★★</span></div><p>Apprenez à rester serein face aux défis</p></div></article>
+      <article class="course-card"><div class="course-image tone-3" role="img" aria-label="Visuel de formation — travail en équipe"><span class="price"><strong>15,99 €</strong><del>60 €</del></span><i class="fa-solid fa-people-group" aria-hidden="true"></i></div><div class="course-details"><h3>Travailler en équipe</h3><p class="teacher">David Moreau <span>|</span> Expert</p><div class="course-rating" role="img" aria-label="Note : 5 étoiles sur 5"><span aria-hidden="true">★★★★★</span></div><p>Collaborez efficacement, même à distance</p></div></article>
+      <article class="course-card"><div class="course-image tone-4" role="img" aria-label="Visuel de formation — gestion du temps"><span class="price"><strong>15,99 €</strong><del>60 €</del></span><i class="fa-regular fa-clock" aria-hidden="true"></i></div><div class="course-details"><h3>Gérer son temps</h3><p class="teacher">Claire Dumas <span>|</span> Coach organisation</p><div class="course-rating" role="img" aria-label="Note : 5 étoiles sur 5"><span aria-hidden="true">★★★★★</span></div><p>Optimisez vos journées et gagnez en efficacité</p></div></article>
+    </div><a class="more-link" href="#formations">Voir plus de formations <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+    <div class="course-section recent"><h2>Les formations récentes</h2><div class="course-grid">
+      <article class="course-card"><div class="course-image tone-5" role="img" aria-label="Visuel de formation — communication"><span class="price"><strong>15,99 €</strong><del>60 €</del></span><i class="fa-regular fa-comments" aria-hidden="true"></i></div><div class="course-details"><h3>Mieux communiquer</h3><p class="teacher">Julien Martel <span>|</span> Coach en comm.</p><div class="course-rating" role="img" aria-label="Note : 5 étoiles sur 5"><span aria-hidden="true">★★★★★</span></div><p>Améliorez vos échanges et votre impact relationnel</p></div></article>
+      <article class="course-card"><div class="course-image tone-6" role="img" aria-label="Visuel de formation — maîtrise des émotions"><span class="price"><strong>15,99 €</strong><del>60 €</del></span><i class="fa-solid fa-heart-pulse" aria-hidden="true"></i></div><div class="course-details"><h3>Maîtriser ses émotions</h3><p class="teacher">Amel Benali <span>|</span> Psych. du travail</p><div class="course-rating" role="img" aria-label="Note : 5 étoiles sur 5"><span aria-hidden="true">★★★★★</span></div><p>Développez calme et intelligence émotionnelle</p></div></article>
+      <article class="course-card"><div class="course-image tone-7" role="img" aria-label="Visuel de formation — résolution de problèmes"><span class="price"><strong>15,99 €</strong><del>60 €</del></span><i class="fa-solid fa-puzzle-piece" aria-hidden="true"></i></div><div class="course-details"><h3>Résoudre les problèmes</h3><p class="teacher">Thomas Rivière <span>|</span> Expert</p><div class="course-rating" role="img" aria-label="Note : 5 étoiles sur 5"><span aria-hidden="true">★★★★★</span></div><p>Analysez, décidez et trouvez des solutions durables</p></div></article>
+      <article class="course-card"><div class="course-image tone-8" role="img" aria-label="Visuel de formation — leadership positif"><span class="price"><strong>15,99 €</strong><del>60 €</del></span><i class="fa-solid fa-compass" aria-hidden="true"></i></div><div class="course-details"><h3>Leadership positif</h3><p class="teacher">Marc Nguyen <span>|</span> Consultant</p><div class="course-rating" role="img" aria-label="Note : 5 étoiles sur 5"><span aria-hidden="true">★★★★★</span></div><p>Inspirez, motivez et fédérez votre équipe</p></div></article>
+    </div><a class="more-link" href="#formations">Voir plus de formations <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div>
+    </div>
+  </section>
+  <section class="testimonials" aria-labelledby="reviews-title"><div class="wrap"><h2 id="reviews-title">Avis clients</h2><div class="review-grid">
+    <article class="review"><img src="assets/juliette.webp" alt="Portrait de Juliette"><div><h3>Juliette</h3><div class="stars" aria-label="5 étoiles">★★★★★</div><blockquote>« J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante, parfait pour se former en autonomie. »</blockquote></div></article>
+    <article class="review"><img src="assets/camille.webp" alt="Portrait de Camille"><div><h3>Camille</h3><div class="stars" aria-label="5 étoiles">★★★★★</div><blockquote>« Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement. »</blockquote></div></article>
+  </div></div></section>
+  <section class="advantages" aria-labelledby="advantages-title"><div class="wrap advantages-inner"><div><p class="eyebrow">APPRENDRE À VOTRE RYTHME</p><h2 id="advantages-title">Les avantages Klivio</h2><ul class="benefit-list"><li><i class="fa-solid fa-chart-line" aria-hidden="true"></i>Suivi de sa progression</li><li><i class="fa-solid fa-list-check" aria-hidden="true"></i>Exercices et QCM pour la mise en pratique</li><li><i class="fa-solid fa-download" aria-hidden="true"></i>Possibilité de télécharger et imprimer les formations</li><li><i class="fa-solid fa-circle-check" aria-hidden="true"></i>Contenu qualitatif et vérifié</li><li><i class="fa-solid fa-clock" aria-hidden="true"></i>Suivi en autonomie, 24h/24, 7j/7</li><li><i class="fa-solid fa-comments" aria-hidden="true"></i>Espaces d’échanges dédiés pour poser ses questions sur les formations</li></ul></div><img class="advantages-photo" src="assets/advantages.webp" alt="Apprenante souriante devant son ordinateur"></div></section>
+  <section class="creator" aria-labelledby="creator-title"><div class="wrap creator-inner"><img class="creator-photo" src="assets/creator.webp" alt="Créatrice de formation préparant un cours"><div><p class="eyebrow">VOUS AVEZ UNE EXPERTISE À PARTAGER ?</p><h2 id="creator-title">Créez vos formations avec Klivio</h2><ul class="creator-list"><li>Commission unique, au pourcentage sur les ventes</li><li>Mise en avant sur la plateforme</li><li>Contrôle total sur le cours : contenu, prix</li><li>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos et de la facturation</li><li>Le professeur reste 100% propriétaire de sa formation et conserve tous ses droits d’auteur</li></ul><a class="dark-cta" href="#contact">Devenir formateur <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></div></div></section>
+  <section class="about" aria-labelledby="about-title"><div class="wrap about-inner"><div><h2 id="about-title">À propos de Klivio</h2><p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p><p>Favorisant l’autonomie d’apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d’une éducation enrichissante et équitable, guidant notre mission d’offrir des opportunités d’apprentissage de qualité.</p></div><img class="about-mark" src="assets/logo_about.jpg" alt="Klivio — apprendre pour aller plus loin"></div></section>
+</main>
+<section class="contact-panel" id="contact"><div class="wrap"><div class="contact-form"><h2>Nous contacter</h2><form id="contact-form"><label for="name">Nom</label><input id="name" name="name" autocomplete="name" placeholder="Votre nom" required><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" placeholder="votre@email.fr" required><label for="message">Votre message</label><textarea id="message" name="message" rows="3" placeholder="Comment pouvons-nous vous aider ?" required></textarea><button type="submit">Envoyer <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button></form><p class="contact-status" id="contact-status" role="status" aria-live="polite" hidden></p></div></div></section>
+<footer class="footer"><div class="wrap footer-main"><div class="footer-bottom"><a class="footer-brand" href="#accueil"><img src="assets/logo.webp" alt="Klivio"></a><div class="footer-column" id="informations"><h3>Informations</h3><a id="mentions-legales" href="#informations">Mentions légales</a><a id="cgu" href="#informations">CGU</a><a id="cgv" href="#informations">CGV</a><a id="faq" href="#informations">FAQ</a><a href="#contact">Contact</a></div><div class="footer-column"><h3>Coordonnées</h3><p>1 place République,<br>75003 Paris</p><p><a href="tel:+33102030405">01.02.03.04.05</a></p><a href="mailto:contact@klivio.fr">contact@klivio.fr</a></div><div class="footer-column" id="espace-membre"><h3>Espace membre</h3><a id="connexion" href="#espace-membre">Connexion</a><a id="inscription" href="#espace-membre">Inscription</a><p class="follow">Suivez-nous</p><img class="social" src="assets/social_icons.jpg" alt="Réseaux sociaux Klivio"></div></div></div><div class="copyright"><div class="wrap">© Klivio — 2025 <span>Apprendre pour aller plus loin.</span></div></div></footer>
+<script>
+(() => {
+  const searchInputs = [...document.querySelectorAll('#header-course-search-input, #course-search-input')];
+  const resetButtons = [...document.querySelectorAll('.header-search-reset, .search-reset')];
+  const status = document.getElementById('course-search-status');
+  const cards = [...document.querySelectorAll('.course-card')];
+  const sections = [...document.querySelectorAll('.course-section')];
+
+  if (searchInputs.length && status && resetButtons.length) {
+    const normalize = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLocaleLowerCase('fr');
+    const filterCourses = source => {
+      const value = source.value;
+      searchInputs.forEach(input => { if (input !== source) input.value = value; });
+      const query = normalize(value.trim());
+      let visibleCount = 0;
+      cards.forEach(card => {
+        const matches = !query || normalize(card.textContent).includes(query);
+        card.hidden = !matches;
+        if (matches) visibleCount++;
+      });
+      sections.forEach(section => {
+        section.hidden = !section.querySelector('.course-card:not([hidden])');
+      });
+      resetButtons.forEach(button => { button.hidden = !value; });
+      status.hidden = !query;
+      if (query) {
+        status.textContent = visibleCount === 0
+          ? 'Aucune formation ne correspond à votre recherche.'
+          : `${visibleCount} formation${visibleCount > 1 ? 's' : ''} trouvée${visibleCount > 1 ? 's' : ''}.`;
+      } else {
+        status.textContent = '';
+      }
+    };
+    searchInputs.forEach(input => input.addEventListener('input', () => filterCourses(input)));
+    resetButtons.forEach(button => button.addEventListener('click', () => {
+      const input = button.closest('.header-search')?.querySelector('input') || document.getElementById('course-search-input');
+      input.value = '';
+      filterCourses(input);
+      try { input.focus({preventScroll: true}); } catch (_) { input.focus(); }
+    }));
+  }
+
+  const contactForm = document.getElementById('contact-form');
+  const contactStatus = document.getElementById('contact-status');
+  if (contactForm && contactStatus) {
+    contactForm.addEventListener('submit', event => {
+      event.preventDefault();
+      if (!contactForm.reportValidity()) return;
+      contactStatus.textContent = 'Votre message est prêt, mais il n’a pas été envoyé : ce site de démonstration ne transmet pas les demandes.';
+      contactStatus.hidden = false;
+    });
+  }
+})();
+</script>
 </body>
-</html> 
+</html>
